@@ -10,6 +10,30 @@
       <meta property="og:type" content="website">
       <link rel="shortcut icon" href="images/favicon/favicon.ico" type="image/x-icon">
       <link rel="stylesheet" type="text/css" href="stylesheet.css">
+      <style>
+         .marigold-gallery {
+            overflow-x: auto;
+            padding: 10px;
+            border: 1px solid #dbe3ef;
+            border-radius: 12px;
+            background: #e7edf7;
+         }
+         .marigold-grid {
+            display: grid;
+            grid-template-columns: repeat(5, minmax(0, 1fr));
+            min-width: 440px;
+            gap: 8px;
+         }
+         .marigold-grid img {
+            display: block;
+            width: 100%;
+            height: auto;
+            aspect-ratio: 1 / 1;
+            object-fit: cover;
+            object-position: center;
+            border-radius: 6px;
+         }
+      </style>
    </head>
    <body>
       <table style="width:100%;max-width:980px;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
@@ -119,18 +143,18 @@
                               <p>
                                  Implemented a computer vision pipeline from the <strong>Marigold</strong> diffusion model paper for monocular depth estimation. Integrated pretrained model checkpoints, inference scripts, and image preprocessing pipelines to perform affine-invariant depth estimation on custom input images, with visualization and evaluation on in-the-wild scenes.
                               </p>
-                              <div style="overflow-x:auto;" role="region" aria-label="Marigold image comparisons" tabindex="0">
-                                 <div style="display:grid;grid-template-columns:repeat(5,minmax(0,1fr));min-width:440px;gap:8px;align-items:center;">
-                                    <img src="images/Marigold/staircase.jpg" alt="Staircase RGB input" loading="lazy" style="display:block;width:100%;aspect-ratio:1;object-fit:contain;">
-                                    <img src="images/Marigold/motorcycle.jpg" alt="Motorcycle RGB input" loading="lazy" style="display:block;width:100%;aspect-ratio:1;object-fit:contain;">
-                                    <img src="images/Marigold/portrait.jpg" alt="Portrait RGB input" loading="lazy" style="display:block;width:100%;aspect-ratio:1;object-fit:contain;">
-                                    <img src="images/Marigold/dog.jpg" alt="Dog RGB input" loading="lazy" style="display:block;width:100%;aspect-ratio:1;object-fit:contain;">
-                                    <img src="images/Marigold/cat.jpg" alt="Cat RGB input" loading="lazy" style="display:block;width:100%;aspect-ratio:1;object-fit:contain;">
-                                    <img src="images/Marigold/staircase-depth.jpg" alt="Staircase depth map" loading="lazy" style="display:block;width:100%;aspect-ratio:1;object-fit:contain;">
-                                    <img src="images/Marigold/motorcycle-depth.jpg" alt="Motorcycle depth map" loading="lazy" style="display:block;width:100%;aspect-ratio:1;object-fit:contain;">
-                                    <img src="images/Marigold/portrait-depth.png" alt="Portrait depth map" loading="lazy" style="display:block;width:100%;aspect-ratio:1;object-fit:contain;">
-                                    <img src="images/Marigold/dog-depth.jpg" alt="Dog depth map" loading="lazy" style="display:block;width:100%;aspect-ratio:1;object-fit:contain;">
-                                    <img src="images/Marigold/cat-depth.png" alt="Cat depth map" loading="lazy" style="display:block;width:100%;aspect-ratio:1;object-fit:contain;">
+                              <div class="marigold-gallery" role="region" aria-label="Marigold image comparisons" tabindex="0">
+                                 <div class="marigold-grid">
+                                    <img src="images/Marigold/staircase.jpg" alt="Staircase RGB input" loading="lazy">
+                                    <img src="images/Marigold/motorcycle.jpg" alt="Motorcycle RGB input" loading="lazy">
+                                    <img src="images/Marigold/portrait.jpg" alt="Portrait RGB input" loading="lazy">
+                                    <img src="images/Marigold/dog.jpg" alt="Dog RGB input" loading="lazy">
+                                    <img src="images/Marigold/cat.jpg" alt="Cat RGB input" loading="lazy">
+                                    <img src="images/Marigold/staircase-depth.jpg" alt="Staircase depth map" loading="lazy">
+                                    <img src="images/Marigold/motorcycle-depth.jpg" alt="Motorcycle depth map" loading="lazy">
+                                    <img src="images/Marigold/portrait-depth.png" alt="Portrait depth map" loading="lazy">
+                                    <img src="images/Marigold/dog-depth.jpg" alt="Dog depth map" loading="lazy">
+                                    <img src="images/Marigold/cat-depth.png" alt="Cat depth map" loading="lazy">
                                  </div>
                               </div>
                            </td>
