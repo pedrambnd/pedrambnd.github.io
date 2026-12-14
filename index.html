@@ -110,9 +110,25 @@
                         <!-- Project: Monocular Depth Estimation -->
                         <tr bgcolor="#f0f6ff">
                            <td style="padding:16px;width:30%;vertical-align:middle">
-                              <div class="colored-box" style="background-color:#c5d8f0;display:flex;align-items:center;justify-content:center;">
-                                 <span style="font-size:13px;color:#444;text-align:center;padding:8px;">Marigold<br>Diffusion Depth</span>
+                              <div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;">
+                                 <strong>RGB input</strong>
+                                 <strong>Depth map</strong>
+                                 <img src="images/Marigold/staircase.webp" alt="Staircase RGB input" loading="lazy" style="display:block;width:100%;height:auto;">
+                                 <img src="images/Marigold/staircase-depth.jpg" alt="Staircase depth map" loading="lazy" style="display:block;width:100%;height:auto;">
                               </div>
+                              <details style="margin-top:8px;">
+                                 <summary>View more examples</summary>
+                                 <div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:6px;">
+                                    <img src="images/Marigold/motorcycle.webp" alt="Motorcycle RGB input" loading="lazy" style="display:block;width:100%;height:auto;">
+                                    <img src="images/Marigold/motorcycle-depth.jpg" alt="Motorcycle depth map" loading="lazy" style="display:block;width:100%;height:auto;">
+                                    <img src="images/Marigold/portrait.webp" alt="Portrait RGB input" loading="lazy" style="display:block;width:100%;height:auto;">
+                                    <img src="images/Marigold/portrait-depth.webp" alt="Portrait depth map" loading="lazy" style="display:block;width:100%;height:auto;">
+                                    <img src="images/Marigold/dog.webp" alt="Dog RGB input" loading="lazy" style="display:block;width:100%;height:auto;">
+                                    <img src="images/Marigold/dog-depth.jpg" alt="Dog depth map" loading="lazy" style="display:block;width:100%;height:auto;">
+                                    <img src="images/Marigold/cat.webp" alt="Cat RGB input" loading="lazy" style="display:block;width:100%;height:auto;">
+                                    <img src="images/Marigold/cat-depth.webp" alt="Cat depth map" loading="lazy" style="display:block;width:100%;height:auto;">
+                                 </div>
+                              </details>
                            </td>
                            <td style="padding:8px;width:70%;vertical-align:middle">
                               <span class="papertitle">Monocular Depth Estimation Using Latent Diffusion Models</span>
