@@ -33,6 +33,31 @@
             object-position: center;
             border-radius: 6px;
          }
+         .yolo-project {
+            display: grid;
+            grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+            align-items: center;
+            gap: 20px;
+         }
+         .yolo-demo {
+            margin: 0;
+            padding: 6px;
+            border: 1px solid #d6dfcd;
+            border-radius: 12px;
+            background: #edf2e8;
+         }
+         .yolo-demo img {
+            display: block;
+            width: 100%;
+            height: auto;
+            border-radius: 7px;
+         }
+         @media (max-width: 600px) {
+            .yolo-project {
+               grid-template-columns: minmax(0, 1fr);
+               gap: 12px;
+            }
+         }
       </style>
    </head>
    <body>
@@ -109,25 +134,23 @@
 
                         <!-- Project: Real-Time Video Object Detection & Segmentation -->
                         <tr bgcolor="#ffffe2">
-                           <td style="padding:16px;width:30%;vertical-align:middle">
-                              <div class="colored-box" style="background-color:#d4e8c2;display:flex;align-items:center;justify-content:center;">
-                                 <span style="font-size:13px;color:#444;text-align:center;padding:8px;">YOLOv8 + SAM<br>Detection &amp; Segmentation
-                                   <img src="images/yolo-sam.gif"
-                                            alt="YOLOv8 and SAM person segmentation demo"
-                                            style="display: block; width: 100%; height: auto;">
-                                 </span>
+                           <td colspan="2" style="padding:16px;">
+                              <div class="yolo-project">
+                                 <figure class="yolo-demo">
+                                    <img src="images/yolo-sam.gif" alt="YOLOv8 and SAM person segmentation demo">
+                                 </figure>
+                                 <div>
+                                    <span class="papertitle">Real-Time Video Object Detection and Segmentation Pipeline</span>
+                                    <br>
+                                    <div style="margin-top:7px;"></div>
+                                    <strong>Pedram Navard</strong>
+                                    <br>
+                                    <em>Computer Vision &nbsp;&middot;&nbsp; 2023 &ndash; 2024</em>
+                                    <p>
+                                       Developed a computer vision pipeline integrating <strong>YOLOv8</strong> object detection with the <strong>Segment Anything Model (SAM)</strong> for real-time person segmentation. Combined bounding-box detection with prompt-based instance segmentation to produce accurate pixel-level masks and overlay visualizations, with automated end-to-end video processing and MP4 output generation for side-by-side performance comparison.
+                                    </p>
+                                 </div>
                               </div>
-                           </td>
-                           <td style="padding:8px;width:70%;vertical-align:middle">
-                              <span class="papertitle">Real-Time Video Object Detection and Segmentation Pipeline</span>
-                              <br>
-                              <div style="margin-top:7px;"></div>
-                              <strong>Pedram Navard</strong>
-                              <br>
-                              <em>Computer Vision &nbsp;&middot;&nbsp; 2023 &ndash; 2024</em>
-                              <p>
-                                 Developed a computer vision pipeline integrating <strong>YOLOv8</strong> object detection with the <strong>Segment Anything Model (SAM)</strong> for real-time person segmentation. Combined bounding-box detection with prompt-based instance segmentation to produce accurate pixel-level masks and overlay visualizations, with automated end-to-end video processing and MP4 output generation for side-by-side performance comparison.
-                              </p>
                            </td>
                         </tr>
 
