@@ -8,10 +8,9 @@
       <meta property="og:title" content="Pedram Navard">
       <meta property="og:description" content="BSc Computer Science & Engineering | Computer Vision, Computer Graphics & Generative AI | Islamic Azad University">
       <meta property="og:type" content="website">
-      <link rel="shortcut icon" href="images/favicon/favicon.ico" type="image/x-icon">
-      <link rel="stylesheet" type="text/css" href="stylesheet.css">
       <style>
          .marigold-gallery {
+            contain: inline-size;
             overflow-x: auto;
             padding: 10px;
             border: 1px solid #dbe3ef;
@@ -57,6 +56,11 @@
                grid-template-columns: minmax(0, 1fr);
                gap: 12px;
             }
+         }
+         @media (max-width: 600px) {
+            .scene-demo, .human-demo { display:block; }
+            .scene-demo > td, .human-demo > td { display:block; width:100% !important; box-sizing:border-box; padding:12px !important; }
+            .scene-demo img, .human-demo img { max-width:390px; margin:auto; }
          }
       </style>
    </head>
@@ -184,9 +188,9 @@
                         </tr>
 
                         <!-- Project: Interactive 3D Scene Reconstruction -->
-                        <tr>
+                        <tr class="scene-demo">
                            <td style="padding:16px;width:30%;vertical-align:middle">
-                              <img src="images/staircase-demo.gif" alt="Camera movement through the reconstructed staircase scene" loading="lazy" style="display:block;width:100%;height:auto;border-radius:8px;">
+                              <img src="images/staircase-demo.gif" width="390" height="390" decoding="async" alt="Camera movement through the reconstructed staircase scene" loading="lazy" style="display:block;width:100%;height:auto;border-radius:8px;">
                            </td>
                            <td style="padding:8px;width:70%;vertical-align:middle">
                               <span class="papertitle">Interactive 3D Scene Reconstruction from Single Images</span>
@@ -202,12 +206,9 @@
                         </tr>
 
                         <!-- Project: Single-Image Human 3D Reconstruction -->
-                        <tr bgcolor="#ffffe2">
+                        <tr class="human-demo" bgcolor="#ffffe2">
                            <td style="padding:16px;width:30%;vertical-align:middle">
-                              <img src="images/staircase-demo.gif"
-                                alt="Interactive 3D Scene Reconstruction"
-                                   loading="lazy"
-                                style="display:block;width:100%;height:auto;border-radius:8px;">
+                              <img src="images/human-demo-9s.gif" alt="Rotating PIFuHD reconstruction of a person wearing a backpack" width="800" height="800" loading="lazy" decoding="async" style="display:block;width:100%;height:auto;border-radius:12px;box-shadow:0 4px 14px rgba(0,0,0,0.12);">
                            </td>
                            <td style="padding:8px;width:70%;vertical-align:middle">
                               <span class="papertitle">Single-Image Human 3D Reconstruction</span>
